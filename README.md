@@ -1,6 +1,6 @@
-# RasaHealthAssistant
+# Medical Management + Chatbot
 
-RasaHealthAssistant is a Django-based medical appointment management platform designed to facilitate interactions between doctors and patients. This system leverages an intelligent chatbot, built with Rasa, to provide a conversational interface through which users can access personalized information such as medical prescriptions, exercise routines, appointment schedules, and more.
+This is a Django-based medical appointment management platform designed to facilitate interactions between doctors and patients. This system leverages an intelligent chatbot, built with Rasa, to provide a conversational interface through which users can access personalized information such as medical prescriptions, exercise routines, appointment schedules, and more.
 
 ## Features
 
@@ -33,10 +33,10 @@ A step-by-step series of examples that tell you how to get a development environ
 
 ```bash
 # Clone this repository
-git clone https://github.com/hitthecodelabs/RasaHealthAssistant.git
+git clone
 
 # Navigate to the project directory
-cd RasaHealthAssistant
+cd HealthAssistant
 
 # Install dependencies
 pip install -r requirements.txt
@@ -47,15 +47,3 @@ python manage.py migrate
 # Run the server locally
 python manage.py runserver
 ```
-
-## Contributing
-Contributions to RasaHealthAssistant are welcome! Here's how you can contribute:
-
-Fork the repository on GitHub.
-Create a new branch for your proposed feature or fix.
-Commit your changes with an informative description.
-Push your branch and submit a pull request.
-We appreciate your input!
-
-## License
-RasaHealthAssistant is open source software licensed under the MIT License. See the LICENSE file for more details.
